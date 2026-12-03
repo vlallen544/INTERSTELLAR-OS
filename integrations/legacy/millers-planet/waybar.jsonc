@@ -1,0 +1,49 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "spacing": 3,
+  "modules-left": [
+    "hyprland/workspaces"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "cpu",
+    "memory",
+    "network",
+    "wireplumber",
+    "battery",
+    "tray"
+  ],
+  "clock": {
+    "format": "{:%H:%M  \u00b7  %a %d %b}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+  "cpu": {
+    "format": "CPU {usage}%",
+    "interval": 5
+  },
+  "memory": {
+    "format": "RAM {}%",
+    "interval": 5
+  },
+  "network": {
+    "format-wifi": "{essid}  {signalStrength}%",
+    "format-ethernet": "LINK",
+    "format-disconnected": "OFFLINE",
+    "interval": 10
+  },
+  "wireplumber": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTE"
+  },
+  "battery": {
+    "format": "BAT {capacity}%",
+    "interval": 30
+  },
+  "tray": {
+    "spacing": 10
+  }
+}

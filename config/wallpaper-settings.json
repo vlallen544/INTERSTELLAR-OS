@@ -1,0 +1,18 @@
+{
+  "gargantua": {
+    "enabled": false,
+    "interval": 1800
+  },
+  "endurance": {
+    "enabled": false,
+    "interval": 1800
+  },
+  "millers-planet": {
+    "enabled": false,
+    "interval": 1800
+  },
+  "tesseract": {
+    "enabled": false,
+    "interval": 1800
+  }
+}

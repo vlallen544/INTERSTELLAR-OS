@@ -1,0 +1,15 @@
+MOVIE FRAME RIGHTS — excluded from the MIT code/vector-asset license
+
+These are genuine frames from Interstellar (2014), downloaded at the user's
+explicit request for this private local desktop collection. Copyright remains
+with Paramount Pictures, Warner Bros. and the film's applicable rights holders.
+
+Publicly accessible source archives do not confer a license to redistribute
+the images. No redistribution license has been verified or is granted by this
+project. Do not present them as CC0, project-original art or AI-generated art.
+Source URLs, archive credits, exact file hashes and resolutions are recorded
+in docs/artwork-provenance.json. The project is unaffiliated with the studios.
+
+Only thumbnails have been resized. Wallpapers preserve the downloaded movie
+frame JPEGs byte-for-byte, including their original framing and color grade.
+The theme code and original SVG/Xcursor assets are separately MIT licensed.

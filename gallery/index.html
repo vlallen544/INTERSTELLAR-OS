@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interstellar OS — Mission archives</title><link rel="icon" href="/assets/thumbnails/gargantua/gargantua-01.jpg"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body data-environment="gargantua">
+<div class="shell">
+  <aside>
+    <a class="brand" href="/" aria-label="Interstellar OS"><span class="orbit-logo" aria-hidden="true">◉</span><span>INTERSTELLAR<span class="brand-small">OPERATING ENVIRONMENTS</span></span></a>
+    <div class="sidebar-label">MISSION CONTROL <span>V.01</span></div>
+    <nav id="environments" aria-label="Environment filter"></nav>
+    <div class="side-note"><span class="signal-dot"></span> LOCAL OPERATIONS<p>Four worlds.<br>One extraordinary journey.</p><div class="coordinate">OMARCHY / HYPRLAND<br>NO EXTERNAL CONNECTION</div></div>
+    <button class="all-button" id="all">↗ &nbsp; Explore all 32 wallpapers</button>
+    <div class="sidebar-footer">A STUDY IN SPACE & TIME<span>INTERSTELLAR · 2014</span></div>
+  </aside>
+  <main>
+    <header><div><span class="crumb">MISSION ARCHIVES</span><span class="divider">/</span><span id="breadcrumb">GARGANTUA</span></div><div class="connection"><span class="signal-dot"></span><span id="connection">Connecting to desktop</span><button id="refresh" title="Refresh desktop status" aria-label="Refresh desktop status">↻</button></div></header>
+    <section class="heading"><div><p class="eyebrow" id="chapter">01 / EVENT HORIZON</p><h1 id="title">Gargantua<span>.</span></h1><p class="intro" id="intro">At the edge of everything we know.</p></div><div class="edition">INTERSTELLAR OS<span>OMARCHY EDITION</span><div class="palette" id="palette"></div></div></section>
+    <section class="hero" aria-label="Wallpaper preview"><img id="hero-image" src="/assets/wallpapers/gargantua/gargantua-01.jpg" alt="Black hole with an amber accretion disk"><div class="hero-top"><span class="badge">ENVIRONMENT PREVIEW</span><button id="fullscreen">⤢ &nbsp; View artwork</button></div><div class="hero-info"><div><p id="hero-number">GARGANTUA / 01</p><h2 id="hero-title">Amber event horizon</h2><p class="hero-meta"><span id="hero-resolution">MOVIE FRAME</span> <span>INTERSTELLAR · 2014</span></p></div><button class="primary" id="apply">Set wallpaper <span>↗</span></button></div></section>
+    <div class="toolbar"><div class="tabs"><button class="tab active" id="collection">THE COLLECTION <span id="count">08</span></button><span id="active-label">DESKTOP STATUS</span></div><div class="actions"><button id="activate">Activate environment</button><button id="random">⤨ &nbsp; Random wallpaper</button></div></div>
+    <section class="grid" id="wallpapers" aria-label="Wallpaper collection"></section>
+    <section class="rotation"><div class="rotation-icon" aria-hidden="true">◷</div><div class="rotation-copy"><h3>Let the universe move.</h3><p>Rotate within this environment. Your other worlds keep their own settings.</p></div><label class="interval-label">CHANGE EVERY<select id="interval" aria-label="Wallpaper rotation interval"><option value="900">15 minutes</option><option value="1800" selected>30 minutes</option><option value="3600">1 hour</option><option value="21600">6 hours</option><option value="86400">24 hours</option></select></label><label class="toggle"><input id="rotation" type="checkbox"><span></span><b>Rotation</b></label><button id="save-rotation">Save settings</button></section>
+    <footer><span>STAY CURIOUS. KEEP EXPLORING.</span><span id="status-foot">32 ORIGINAL FILM FRAMES / 4 ENVIRONMENTS</span></footer>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="preview"><button id="close-preview" aria-label="Close preview">×</button><img id="preview-image" alt="Full artwork preview"><p id="preview-caption"></p></dialog>
+</body></html>

@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-03 22:37:29",
+  "themes": [
+    {
+      "theme": "gargantua",
+      "configErrors": "",
+      "rounding": 16,
+      "shell": "ok",
+      "wallpaper": "gargantua-01.jpg"
+    },
+    {
+      "theme": "endurance",
+      "configErrors": "",
+      "rounding": 3,
+      "shell": "ok",
+      "wallpaper": "endurance-01.jpg"
+    },
+    {
+      "theme": "millers-planet",
+      "configErrors": "",
+      "rounding": 14,
+      "shell": "ok",
+      "wallpaper": "millers-planet-01.jpg"
+    },
+    {
+      "theme": "tesseract",
+      "configErrors": "",
+      "rounding": 6,
+      "shell": "ok",
+      "wallpaper": "tesseract-01.jpg"
+    }
+  ],
+  "rotation": {
+    "timerStarted": true,
+    "oneshotChangedWallpaper": true,
+    "timerStopped": true,
+    "wallpaperBefore": "tesseract-01.jpg",
+    "wallpaperAfter": "tesseract-03.jpg"
+  },
+  "lockAuthenticationTested": false,
+  "optionalLegacyAppsTested": false,
+  "desktopScreenshotsPublished": false
+}

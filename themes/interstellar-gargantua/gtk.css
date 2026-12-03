@@ -1,0 +1,16 @@
+/* Interstellar OS — optional GTK 3/4 named-color overlay. */
+@define-color accent_color #F0B875;
+@define-color accent_bg_color #D98A45;
+@define-color accent_fg_color #E7E5E0;
+@define-color window_bg_color #050608;
+@define-color window_fg_color #E7E5E0;
+@define-color view_bg_color #10131B;
+@define-color view_fg_color #E7E5E0;
+@define-color headerbar_bg_color #10131B;
+@define-color headerbar_fg_color #E7E5E0;
+@define-color popover_bg_color #151E2B;
+@define-color popover_fg_color #E7E5E0;
+@define-color card_bg_color #151E2B;
+@define-color card_fg_color #E7E5E0;
+@define-color sidebar_bg_color #10131B;
+@define-color sidebar_fg_color #E7E5E0;

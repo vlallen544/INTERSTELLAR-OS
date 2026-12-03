@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+references/
+*.download.jpg
+.env
+*.log
+dist/

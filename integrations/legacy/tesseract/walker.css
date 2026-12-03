@@ -1,0 +1,7 @@
+@define-color window_bg_color #08080D;
+@define-color accent_bg_color #51456F;
+@define-color theme_fg_color #E9E0D4;
+window { color: #E9E0D4; }
+.box-wrapper { background: #08080D; border: 1px solid #51456F; border-radius: 6px; padding: 20px; }
+entry { color: #E9E0D4; background: #171525; }
+child:selected { background: #242039; color: #D5A36A; }

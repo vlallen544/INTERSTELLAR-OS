@@ -1,0 +1,17 @@
+[Icon Theme]
+Name=Interstellar TESSERACT
+Comment=Original orbital line icons with Adwaita fallback
+Inherits=Adwaita,hicolor
+Directories=scalable/apps,scalable/places
+[scalable/apps]
+Size=32
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=Applications
+[scalable/places]
+Size=32
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=Places

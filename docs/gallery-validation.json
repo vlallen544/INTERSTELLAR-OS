@@ -1,0 +1,31 @@
+{
+  "checks": [
+    "Initial collection renders eight frames",
+    "gargantua filter: eight frames",
+    "gargantua desktop: no horizontal overflow",
+    "endurance filter: eight frames",
+    "endurance desktop: no horizontal overflow",
+    "millers-planet filter: eight frames",
+    "millers-planet desktop: no horizontal overflow",
+    "tesseract filter: eight frames",
+    "tesseract desktop: no horizontal overflow",
+    "All frames: 32 images",
+    "Full artwork preview opens",
+    "Preview closes",
+    "gargantua mobile: no horizontal overflow",
+    "endurance mobile: no horizontal overflow",
+    "millers-planet mobile: no horizontal overflow",
+    "tesseract mobile: no horizontal overflow",
+    "No browser JavaScript exceptions"
+  ],
+  "exceptions": [],
+  "desktop": [
+    1440,
+    1100
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "capturedAt": "2026-12-03T16:57:52.365Z"
+}

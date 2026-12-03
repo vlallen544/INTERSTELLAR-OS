@@ -1,0 +1,8 @@
+format = "$directory$git_branch$character"
+[directory]
+style = "bold #A8B9BC"
+[git_branch]
+style = "#829BA4"
+[character]
+success_symbol = "[❯](#A8B9BC)"
+error_symbol = "[❯](#E59B91)"
